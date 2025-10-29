@@ -1,12 +1,9 @@
-/**
- * Hello World Node.js example
- * Demonstrates basic Node.js console output
- */
+// bad style example for MR review
 
-function sayHello() {
-    const now = new Date();
-    console.log("Hello World! Current time is:", now.toLocaleTimeString());
+var TIME= new Date() // should use const and semicolon
+
+function Sayhello ( name ){
+    console.log( "HELLO "+ name + " !!! " ) // inconsistent spacing, uppercase function name, missing semicolon
 }
 
-// Call the function
-sayHello();
+Sayhello( "world" )
